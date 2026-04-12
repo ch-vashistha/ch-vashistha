@@ -1,6 +1,4 @@
-## Project student at IUCAA working in gravitational physics. 
-
-  Research interests: modified gravity, compact objects, gravitational wave theory
+Research interests: modified gravity, compact objects, gravitational wave theory
 
 <!--
 **ch-vashistha/ch-vashistha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
